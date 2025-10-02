@@ -16,26 +16,11 @@
 
     <button onclick="pnome();" id="btn0">Ok</button>
 
-    <br>
-
-    <button onclick="cor();">Cores</button>
-    
-    <br>
-
-
-    <select id="corFundo" onchange="mudaCor();">
-        <option value="red">Vermelho</option>
-        <option value="green">Verde</option>
-        <option value="yellow">Amarelo</option>
-        <option value="blue">Azul</option>
-    </select>
-
     <script>
         function pnome(){
             let nome=document.getElementById("nome");
             let texto = nome.value;
             document.getElementById("nomeu").innerText=texto;
-            alert(texto);
         }
 
         document.addEventListener('keydown',function(event){
@@ -43,34 +28,6 @@
                 document.getElementById("btn0").click();
             }
         });
-
-        function cor(){
-            
-            let contagem = 0; 
-
-                if (contagem == 0) {
-                    document.getElementById('nomeu').style.color = "red";
-                    contagem += 1;
-                }
-                else if (contagem == 1) {
-                    document.getElementById('nomeu').style.color = "blue";
-                    contagem += 1;
-                }
-                else if (contagem == 2) {
-                    document.getElementById("nomeu").style.color = "green"; 
-                    contagem += 1;
-                }
-                else {
-                    document.getElementById("nomeu").style.color = "black"; 
-                    contagem = 0;
-                }
-             
-        }
-
-        function mudaCor(){
-            let cor = document.getElementById('corFundo').value;
-            document.body.style.backgroundColor = cor;
-        }
 
     </script>
    
